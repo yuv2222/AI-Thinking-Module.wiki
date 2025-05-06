@@ -129,6 +129,6 @@ python ai_thinking_pipeline.py
 
 ## 📄 License
 
-MIT License. See [LICENSE](../blob/main/LICENSE) for details.
+MIT License. See [LICENSE](../blob/master/LICENSE) for details.
 
 
